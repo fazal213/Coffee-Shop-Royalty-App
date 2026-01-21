@@ -1,0 +1,47 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #FFF9F0;
+  font-family: 'Quicksand', sans-serif;
+  color: #A67C6D;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E8D5C4;
+  border-radius: 10px;
+}
+
+.font-arabic {
+  font-family: 'Almarai', sans-serif;
+}
+
+.bg-latte-gradient {
+  background: linear-gradient(135deg, #F4E4D7 0%, #E8D5C4 100%);
+}
+
+.bg-peach-gradient {
+  background: linear-gradient(135deg, #FFF0E6 0%, #F5D5C8 100%);
+}
+
+.bg-brown-gradient {
+  background: linear-gradient(135deg, #A67C6D 0%, #8A6558 100%);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
